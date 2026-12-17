@@ -1,5 +1,4 @@
 # hw03-bill 
-# davaleba :P
 
 Bill: 87
 Friends: 4
